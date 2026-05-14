@@ -1,0 +1,16 @@
+{
+  "name": "typescript-api",
+  "version": "1.0.0",
+  "description": "API nativa em TypeScript para retorno de horário",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+}
